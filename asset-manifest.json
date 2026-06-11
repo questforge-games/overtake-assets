@@ -1,0 +1,176 @@
+[
+  {
+    "file": "cars/car_comet_90_back_view.png",
+    "width": 352,
+    "height": 184,
+    "role": "Comet 90 car back view"
+  },
+  {
+    "file": "cars/car_veloce_s_back_view.png",
+    "width": 352,
+    "height": 184,
+    "role": "Veloce S car back view"
+  },
+  {
+    "file": "cars/car_strada_gt_back_view.png",
+    "width": 352,
+    "height": 184,
+    "role": "Strada GT car back view"
+  },
+  {
+    "file": "cars/car_nx_prototype_back_view.png",
+    "width": 352,
+    "height": 184,
+    "role": "NX Prototype car back view"
+  },
+  {
+    "file": "desert_map/sky_desert_sunset.png",
+    "width": 1024,
+    "height": 512,
+    "role": "desert sunset sky"
+  },
+  {
+    "file": "desert_map/cactus_column.png",
+    "width": 270,
+    "height": 506,
+    "role": "desert roadside cactus"
+  },
+  {
+    "file": "desert_map/tree_palm.png",
+    "width": 470,
+    "height": 769,
+    "role": "desert roadside palm"
+  },
+  {
+    "file": "desert_map/desert_rock.png",
+    "width": 445,
+    "height": 278,
+    "role": "desert roadside rock"
+  },
+  {
+    "file": "desert_map/billboard_checkpoint.png",
+    "width": 445,
+    "height": 227,
+    "role": "desert roadside billboard"
+  },
+  {
+    "file": "urban_map/sky_urban_day.png",
+    "width": 1024,
+    "height": 512,
+    "role": "urban daytime sky"
+  },
+  {
+    "file": "urban_map/building_glass_tower.png",
+    "width": 324,
+    "height": 607,
+    "role": "urban roadside building"
+  },
+  {
+    "file": "urban_map/building_brick_block.png",
+    "width": 496,
+    "height": 607,
+    "role": "urban roadside building"
+  },
+  {
+    "file": "urban_map/tree_urban.png",
+    "width": 364,
+    "height": 607,
+    "role": "urban roadside tree"
+  },
+  {
+    "file": "urban_map/roadside_lamp.png",
+    "width": 99,
+    "height": 342,
+    "role": "urban roadside lamp"
+  },
+  {
+    "file": "urban_map/billboard_checkpoint.png",
+    "width": 445,
+    "height": 227,
+    "role": "urban roadside billboard"
+  },
+  {
+    "file": "night_map/sky_neon_night.png",
+    "width": 1024,
+    "height": 512,
+    "role": "night city sky"
+  },
+  {
+    "file": "night_map/building_neon_tower.png",
+    "width": 323,
+    "height": 607,
+    "role": "night roadside building"
+  },
+  {
+    "file": "night_map/building_neon_sign.png",
+    "width": 432,
+    "height": 251,
+    "role": "night roadside sign"
+  },
+  {
+    "file": "night_map/roadside_lamp.png",
+    "width": 99,
+    "height": 342,
+    "role": "night roadside lamp"
+  },
+  {
+    "file": "night_map/building_glass_tower.png",
+    "width": 324,
+    "height": 607,
+    "role": "night roadside building"
+  },
+  {
+    "file": "night_map/billboard_checkpoint.png",
+    "width": 445,
+    "height": 227,
+    "role": "night roadside billboard"
+  },
+  {
+    "file": "night_map/sky_neon_background_buildings.png",
+    "width": 1774,
+    "height": 887,
+    "role": "night distant skyline"
+  },
+  {
+    "file": "training_map/sky_urban_day.png",
+    "width": 1024,
+    "height": 512,
+    "role": "training daytime sky"
+  },
+  {
+    "file": "training_map/building_glass_tower.png",
+    "width": 324,
+    "height": 607,
+    "role": "training roadside building"
+  },
+  {
+    "file": "training_map/building_brick_block.png",
+    "width": 496,
+    "height": 607,
+    "role": "training roadside building"
+  },
+  {
+    "file": "training_map/tree_urban.png",
+    "width": 364,
+    "height": 607,
+    "role": "training roadside tree"
+  },
+  {
+    "file": "training_map/roadside_lamp.png",
+    "width": 99,
+    "height": 342,
+    "role": "training roadside lamp"
+  },
+  {
+    "file": "training_map/billboard_checkpoint.png",
+    "width": 445,
+    "height": 227,
+    "role": "training roadside billboard"
+  },
+  {
+    "file": "items/no2-transparent.png",
+    "width": 1536,
+    "height": 1024,
+    "role": "nitro powerup bottle"
+  }
+]
